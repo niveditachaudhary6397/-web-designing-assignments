@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #f2f2f2;
+    text-align: center;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #222;
+    padding: 1rem;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.links a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+.links a:hover {
+    background-color: blue;
+}
+
+/* Tablet and Desktop */
+@media (min-width: 768px) {
+    .navbar {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 1rem 5%;
+    }
+}
