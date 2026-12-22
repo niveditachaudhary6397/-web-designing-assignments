@@ -1,0 +1,42 @@
+body {
+    font-family: Arial;
+    margin: 10px;
+}
+
+header {
+    display: block;
+    background-color: lightgray;
+    text-align: center;
+    padding: 15px;
+}
+
+a {
+    display: inline-block;
+    padding: 10px;
+    margin: 5px;
+    text-decoration: none;
+    color: black;
+}
+
+.menu a {
+    background-color: lightblue;
+    float: left;
+}
+
+.second {
+    clear: both;
+}
+
+.second a {
+    background-color: lightgreen;
+    float: left;
+}
+
+p {
+    clear: both;
+    padding: 10px;
+}
+
+span {
+    display: inline;
+}
