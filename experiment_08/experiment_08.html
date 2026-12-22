@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile Cards</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 30px;
+      background-color: #f5f5f5;
+      font-family: Arial, sans-serif;
+    }
+
+    .cards-container {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      min-height: 220px;
+      padding: 20px;
+      border: 2px solid #333;
+      background-color: white;
+    }
+
+    .card {
+      width: 230px;
+      padding: 14px;
+      border-radius: 10px;
+      background-color: white;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+      text-align: center;
+    }
+
+    .avatar {
+      display: flex;
+      width: 66px;
+      height: 66px;
+      margin: 0 auto 10px;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background-color: #087bfa;
+      color: white;
+      font-weight: bold;
+    }
+
+    .card h2 {
+      margin: 8px 0 5px;
+      font-size: 16px;
+    }
+
+    .card p {
+      margin: 3px 0;
+      color: #555;
+      font-size: 12px;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="cards-container">
+    <article class="card">
+      <div class="avatar">JK</div>
+      <h2>Jeet Kumar</h2>
+      <p>B.Tech - CSE</p>
+      <p>Roll No: 21CS1007</p>
+      <p>1st Year</p>
+    </article>
+
+    <article class="card">
+      <div class="avatar">AR</div>
+      <h2>Asha Rani</h2>
+      <p>B.Tech - IT</p>
+      <p>Roll No: 21IT1012</p>
+      <p>1st Year</p>
+    </article>
+
+    <article class="card">
+      <div class="avatar">RK</div>
+      <h2>Rohit Kumar</h2>
+      <p>B.Tech - ECE</p>
+      <p>Roll No: 21EC1009</p>
+      <p>1st Year</p>
+    </article>
+  </main>
+</body>
+</html>
