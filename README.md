@@ -7,8 +7,8 @@ A collection of my web designing practical experiments. I have saved the code I 
 | Technology | Experiments |
 | --- | --- |
 | HTML | 18 |
-| HTML and CSS | 10 |
-| **Total** | **28** |
+| HTML and CSS | 12 |
+| **Total** | **30** |
 
 ## What I learned
 
